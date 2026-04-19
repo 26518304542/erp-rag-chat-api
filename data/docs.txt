@@ -1,0 +1,7 @@
+Fatura oluşturmak için /api/fatura endpointine POST isteği atılır.
+
+Müşteri silmek için /api/musteri/{id} DELETE kullanılır.
+
+Sipariş oluşturma işlemi müşteri id ile yapılır.
+
+Fatura iptal etmek için /api/fatura/iptal endpointi kullanılır.
